@@ -96,3 +96,9 @@ npm run lint
 ---
 
 If you want, I can also add a short development note explaining how to point the frontend at a different API URL or add environment variables for the API base. Would you like that included?
+
+## Link del Front-end
+ - https://github.com/Isac-Coder/Prueva-Desempe-o-TS.git
+
+## Link del Back-end
+  - https://github.com/Isac-Coder/plancity-api-back.git
