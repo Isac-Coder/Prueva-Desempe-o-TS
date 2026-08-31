@@ -20,7 +20,7 @@ export function useFetch<T>(path: string | null){
             setState({ data: null, loading: false, error: null});
             return;
         }
-   
+
         setState({ data: null, loading: false, error: null});
 
         try{

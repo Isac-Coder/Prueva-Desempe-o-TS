@@ -35,9 +35,9 @@ function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <Link to="/" className="flex items-center gap-2 text-xl font-black tracking-tight text-white">
           <span className="rounded-xl bg-gradient-to-r from-orange-500 via-amber-400 to-orange-300 px-2.5 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-950 shadow-lg shadow-orange-500/30">
-            Local
+            Plan
           </span>
-          <span className="text-slate-100">Scene</span>
+          <span className="text-slate-100">City</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
