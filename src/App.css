@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#07111f] text-slate-100 font-sans antialiased selection:bg-orange-500 selection:text-white;
+    background-image:
+      radial-gradient(circle at top, rgba(251, 146, 60, 0.18), transparent 30%),
+      radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.14), transparent 30%),
+      linear-gradient(180deg, #07111f 0%, #0b1220 100%);
+  }
+
+  a {
+    @apply transition-all duration-200;
+  }
+}
+
+@layer components {
+  .soft-panel {
+    @apply rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-[0_20px_60px_rgba(15,23,42,0.35)];
+  }
+
+  .event-chip {
+    @apply inline-flex items-center rounded-full border border-orange-400/30 bg-orange-500/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-orange-200;
+  }
+
+  .hero-glow {
+    background: radial-gradient(circle at center, rgba(251, 146, 60, 0.28), rgba(15, 23, 42, 0) 55%);
+  }
+}
